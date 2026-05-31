@@ -1,0 +1,18 @@
+#utilities
+numpy #array
+pandas #data manipulation
+
+#Face Recognition
+scikit-learn #machine learning library
+dlib-bin
+
+git+https://github.com/ageitgey/face_recognition_models # to get the face recognition models, which is a dependency of face_recognition (embeddings)
+setuptools # to avoid the error of face_recognition_models 
+
+supabase<70.0.0 # to connect to the database
+bcrypt # to decode the password
+
+segno # to create a qr code
+pillow #to preprocess the image for face recognition
+
+streamlit # to create the web app
